@@ -1,0 +1,48 @@
+@model Streamer.Services.DTOs.AlbumDto
+@{
+    ViewData["Title"] = Model.Title;
+}
+
+<h2>@Model.Title</h2>
+<p>por <strong>@Model.BandName</strong> &middot; @Model.ReleaseYear</p>
+
+<table class="table mt-3">
+    <thead>
+        <tr>
+            <th>#</th>
+            <th>Título</th>
+            <th>Duração</th>
+            <th>Ações</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var song in Model.Songs)
+        {
+            <tr>
+                <td>@song.TrackNumber</td>
+                <td>@song.Title</td>
+                <td>@TimeSpan.FromSeconds(song.DurationSeconds).ToString(@"m\:ss")</td>
+                <td>
+                    @if (Context.Session.GetString("UserId") != null)
+                    {
+                        <form asp-controller="Favorite" asp-action="ToggleSong" method="post" class="d-inline">
+                            @Html.AntiForgeryToken()
+                            <input type="hidden" name="songId" value="@song.Id" />
+                            <input type="hidden" name="returnUrl" value="@Context.Request.Path" />
+                            @if (song.IsFavorite)
+                            {
+                                <button type="submit" class="btn btn-sm btn-danger">&#9829; Favoritado</button>
+                            }
+                            else
+                            {
+                                <button type="submit" class="btn btn-sm btn-outline-danger">&#9825; Favoritar</button>
+                            }
+                        </form>
+                    }
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<a asp-action="Bands" class="btn btn-secondary">Voltar para Bandas</a>

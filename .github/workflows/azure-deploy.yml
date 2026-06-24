@@ -1,0 +1,47 @@
+name: Build and Deploy to Azure
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+env:
+  DOTNET_VERSION: '8.0.x'
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+    - uses: actions/checkout@v4
+
+    - name: Setup .NET
+      uses: actions/setup-dotnet@v4
+      with:
+        dotnet-version: ${{ env.DOTNET_VERSION }}
+
+    - name: Restore
+      run: dotnet restore Streamer.sln
+
+    - name: Build
+      run: dotnet build Streamer.sln --configuration Release --no-restore
+
+    - name: Publish API
+      run: dotnet publish src/Streamer.Api/Streamer.Api.csproj -c Release -o ./publish/api --no-build
+
+    - name: Publish Web
+      run: dotnet publish src/Streamer.Web/Streamer.Web.csproj -c Release -o ./publish/web --no-build
+
+    - name: Deploy API to Azure
+      uses: azure/webapps-deploy@v3
+      with:
+        app-name: ${{ secrets.AZURE_WEBAPP_API_NAME }}
+        publish-profile: ${{ secrets.AZURE_API_PUBLISH_PROFILE }}
+        package: ./publish/api
+
+    - name: Deploy Web to Azure
+      uses: azure/webapps-deploy@v3
+      with:
+        app-name: ${{ secrets.AZURE_WEBAPP_WEB_NAME }}
+        publish-profile: ${{ secrets.AZURE_WEB_PUBLISH_PROFILE }}
+        package: ./publish/web

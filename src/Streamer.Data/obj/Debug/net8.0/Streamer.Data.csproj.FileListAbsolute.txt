@@ -1,0 +1,17 @@
+/Users/matheuspereirasantos/Desktop/programacao/projeto1Inf/Projeto2/src/Streamer.Data/bin/Debug/net8.0/Streamer.Data.deps.json
+/Users/matheuspereirasantos/Desktop/programacao/projeto1Inf/Projeto2/src/Streamer.Data/bin/Debug/net8.0/Streamer.Data.runtimeconfig.json
+/Users/matheuspereirasantos/Desktop/programacao/projeto1Inf/Projeto2/src/Streamer.Data/bin/Debug/net8.0/Streamer.Data.dll
+/Users/matheuspereirasantos/Desktop/programacao/projeto1Inf/Projeto2/src/Streamer.Data/bin/Debug/net8.0/Streamer.Data.pdb
+/Users/matheuspereirasantos/Desktop/programacao/projeto1Inf/Projeto2/src/Streamer.Data/bin/Debug/net8.0/Streamer.Domain.dll
+/Users/matheuspereirasantos/Desktop/programacao/projeto1Inf/Projeto2/src/Streamer.Data/bin/Debug/net8.0/Streamer.Domain.pdb
+/Users/matheuspereirasantos/Desktop/programacao/projeto1Inf/Projeto2/src/Streamer.Data/obj/Debug/net8.0/Streamer.Data.csproj.AssemblyReference.cache
+/Users/matheuspereirasantos/Desktop/programacao/projeto1Inf/Projeto2/src/Streamer.Data/obj/Debug/net8.0/Streamer.Data.GeneratedMSBuildEditorConfig.editorconfig
+/Users/matheuspereirasantos/Desktop/programacao/projeto1Inf/Projeto2/src/Streamer.Data/obj/Debug/net8.0/Streamer.Data.AssemblyInfoInputs.cache
+/Users/matheuspereirasantos/Desktop/programacao/projeto1Inf/Projeto2/src/Streamer.Data/obj/Debug/net8.0/Streamer.Data.AssemblyInfo.cs
+/Users/matheuspereirasantos/Desktop/programacao/projeto1Inf/Projeto2/src/Streamer.Data/obj/Debug/net8.0/Streamer.Data.csproj.CoreCompileInputs.cache
+/Users/matheuspereirasantos/Desktop/programacao/projeto1Inf/Projeto2/src/Streamer.Data/obj/Debug/net8.0/Streamer.A19D2C4A.Up2Date
+/Users/matheuspereirasantos/Desktop/programacao/projeto1Inf/Projeto2/src/Streamer.Data/obj/Debug/net8.0/Streamer.Data.dll
+/Users/matheuspereirasantos/Desktop/programacao/projeto1Inf/Projeto2/src/Streamer.Data/obj/Debug/net8.0/refint/Streamer.Data.dll
+/Users/matheuspereirasantos/Desktop/programacao/projeto1Inf/Projeto2/src/Streamer.Data/obj/Debug/net8.0/Streamer.Data.pdb
+/Users/matheuspereirasantos/Desktop/programacao/projeto1Inf/Projeto2/src/Streamer.Data/obj/Debug/net8.0/Streamer.Data.genruntimeconfig.cache
+/Users/matheuspereirasantos/Desktop/programacao/projeto1Inf/Projeto2/src/Streamer.Data/obj/Debug/net8.0/ref/Streamer.Data.dll

@@ -1,0 +1,11 @@
+/Users/matheuspereirasantos/Desktop/programacao/projeto1Inf/Projeto2/src/Streamer.Domain/bin/Debug/net8.0/Streamer.Domain.deps.json
+/Users/matheuspereirasantos/Desktop/programacao/projeto1Inf/Projeto2/src/Streamer.Domain/bin/Debug/net8.0/Streamer.Domain.dll
+/Users/matheuspereirasantos/Desktop/programacao/projeto1Inf/Projeto2/src/Streamer.Domain/bin/Debug/net8.0/Streamer.Domain.pdb
+/Users/matheuspereirasantos/Desktop/programacao/projeto1Inf/Projeto2/src/Streamer.Domain/obj/Debug/net8.0/Streamer.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/matheuspereirasantos/Desktop/programacao/projeto1Inf/Projeto2/src/Streamer.Domain/obj/Debug/net8.0/Streamer.Domain.AssemblyInfoInputs.cache
+/Users/matheuspereirasantos/Desktop/programacao/projeto1Inf/Projeto2/src/Streamer.Domain/obj/Debug/net8.0/Streamer.Domain.AssemblyInfo.cs
+/Users/matheuspereirasantos/Desktop/programacao/projeto1Inf/Projeto2/src/Streamer.Domain/obj/Debug/net8.0/Streamer.Domain.csproj.CoreCompileInputs.cache
+/Users/matheuspereirasantos/Desktop/programacao/projeto1Inf/Projeto2/src/Streamer.Domain/obj/Debug/net8.0/Streamer.Domain.dll
+/Users/matheuspereirasantos/Desktop/programacao/projeto1Inf/Projeto2/src/Streamer.Domain/obj/Debug/net8.0/refint/Streamer.Domain.dll
+/Users/matheuspereirasantos/Desktop/programacao/projeto1Inf/Projeto2/src/Streamer.Domain/obj/Debug/net8.0/Streamer.Domain.pdb
+/Users/matheuspereirasantos/Desktop/programacao/projeto1Inf/Projeto2/src/Streamer.Domain/obj/Debug/net8.0/ref/Streamer.Domain.dll

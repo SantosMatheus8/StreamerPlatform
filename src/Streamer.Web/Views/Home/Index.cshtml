@@ -1,0 +1,32 @@
+@{
+    ViewData["Title"] = "Início";
+}
+
+<div class="text-center py-5">
+    <h1 class="display-3 fw-bold" style="color: #00d4ff;">Streamer</h1>
+    <p class="lead">Sua música, do seu jeito. Descubra bandas, crie playlists e aproveite o streaming.</p>
+    <hr class="my-4" style="border-color: #333;" />
+    <div class="row mt-4">
+        <div class="col-md-4">
+            <div class="card p-4 mb-3">
+                <h3>Descobrir</h3>
+                <p>Navegue pelo nosso catálogo de bandas e álbuns.</p>
+                <a asp-controller="Music" asp-action="Bands" class="btn btn-primary">Ver Bandas</a>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card p-4 mb-3">
+                <h3>Buscar</h3>
+                <p>Encontre suas músicas e artistas favoritos rapidamente.</p>
+                <a asp-controller="Music" asp-action="Search" class="btn btn-primary">Buscar Música</a>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card p-4 mb-3">
+                <h3>Assinar</h3>
+                <p>Escolha um plano e desbloqueie streaming ilimitado.</p>
+                <a asp-controller="Subscription" asp-action="Plans" class="btn btn-success">Ver Planos</a>
+            </div>
+        </div>
+    </div>
+</div>

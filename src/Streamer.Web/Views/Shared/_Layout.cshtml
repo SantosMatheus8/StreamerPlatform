@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Streamer</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <style>
+        body { background-color: #121212; color: #e0e0e0; }
+        .navbar { background-color: #1a1a2e !important; }
+        .navbar-brand, .nav-link { color: #00d4ff !important; }
+        .nav-link:hover { color: #ffffff !important; }
+        .card { background-color: #1e1e2e; border: 1px solid #333; }
+        .card-title, .card-text, h1, h2, h3, h4, h5 { color: #e0e0e0; }
+        .btn-primary { background-color: #6c5ce7; border-color: #6c5ce7; }
+        .btn-primary:hover { background-color: #5a4bd1; }
+        .btn-outline-danger { color: #ff6b6b; border-color: #ff6b6b; }
+        .btn-success { background-color: #00b894; border-color: #00b894; }
+        .footer { background-color: #1a1a2e; color: #888; }
+        .table { color: #e0e0e0; }
+        .form-control { background-color: #2d2d44; border-color: #444; color: #e0e0e0; }
+        .form-control:focus { background-color: #2d2d44; color: #e0e0e0; border-color: #6c5ce7; }
+        a { color: #00d4ff; }
+        .badge-plan { font-size: 1rem; }
+        .favorite-btn { cursor: pointer; font-size: 1.2rem; }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-sm navbar-dark mb-3">
+            <div class="container-fluid">
+                <a class="navbar-brand fw-bold" asp-controller="Home" asp-action="Index">Streamer</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target=".navbar-collapse">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="navbar-collapse collapse d-sm-inline-flex justify-content-between">
+                    <ul class="navbar-nav flex-grow-1">
+                        <li class="nav-item">
+                            <a class="nav-link" asp-controller="Music" asp-action="Bands">Bandas</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" asp-controller="Music" asp-action="Search">Buscar</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" asp-controller="Subscription" asp-action="Plans">Planos</a>
+                        </li>
+                        @if (Context.Session.GetString("UserId") != null)
+                        {
+                            <li class="nav-item">
+                                <a class="nav-link" asp-controller="Playlist" asp-action="Index">Playlists</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" asp-controller="Favorite" asp-action="Songs">Favoritos</a>
+                            </li>
+                        }
+                    </ul>
+                    <ul class="navbar-nav">
+                        @if (Context.Session.GetString("UserId") != null)
+                        {
+                            <li class="nav-item">
+                                <span class="nav-link">Olá, @Context.Session.GetString("UserName")</span>
+                            </li>
+                            <li class="nav-item">
+                                <form asp-controller="Account" asp-action="Logout" method="post">
+                                    @Html.AntiForgeryToken()
+                                    <button type="submit" class="nav-link btn btn-link">Sair</button>
+                                </form>
+                            </li>
+                        }
+                        else
+                        {
+                            <li class="nav-item">
+                                <a class="nav-link" asp-controller="Account" asp-action="Login">Entrar</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" asp-controller="Account" asp-action="Register">Cadastrar</a>
+                            </li>
+                        }
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <div class="container">
+        @if (TempData["Success"] != null)
+        {
+            <div class="alert alert-success">@TempData["Success"]</div>
+        }
+        @if (TempData["Error"] != null)
+        {
+            <div class="alert alert-danger">@TempData["Error"]</div>
+        }
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+    <footer class="border-top footer text-muted mt-5 py-3">
+        <div class="container text-center">
+            &copy; 2026 - Streamer Plataforma de Música
+        </div>
+    </footer>
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

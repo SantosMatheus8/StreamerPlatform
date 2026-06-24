@@ -1,0 +1,22 @@
+FROM mcr.microsoft.com/dotnet/aspnet:8.0 AS base
+WORKDIR /app
+EXPOSE 80
+
+FROM mcr.microsoft.com/dotnet/sdk:8.0 AS build
+WORKDIR /src
+
+COPY Streamer.sln .
+COPY src/Streamer.Domain/Streamer.Domain.csproj src/Streamer.Domain/
+COPY src/Streamer.Data/Streamer.Data.csproj src/Streamer.Data/
+COPY src/Streamer.Services/Streamer.Services.csproj src/Streamer.Services/
+COPY src/Streamer.Api/Streamer.Api.csproj src/Streamer.Api/
+COPY src/Streamer.Web/Streamer.Web.csproj src/Streamer.Web/
+RUN dotnet restore Streamer.sln
+
+COPY . .
+RUN dotnet publish src/Streamer.Web/Streamer.Web.csproj -c Release -o /app/publish --no-restore
+
+FROM base AS final
+WORKDIR /app
+COPY --from=build /app/publish .
+ENTRYPOINT ["dotnet", "Streamer.Web.dll"]

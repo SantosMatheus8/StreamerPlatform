@@ -1,0 +1,36 @@
+@model IEnumerable<Streamer.Services.DTOs.PlaylistDto>
+@{
+    ViewData["Title"] = "Minhas Playlists";
+}
+
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h2>Minhas Playlists</h2>
+    <a asp-action="Create" class="btn btn-success">+ Nova Playlist</a>
+</div>
+
+@if (!Model.Any())
+{
+    <div class="alert alert-info">Você ainda não tem nenhuma playlist. Crie uma!</div>
+}
+else
+{
+    <div class="row">
+        @foreach (var playlist in Model)
+        {
+            <div class="col-md-4 mb-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title">@playlist.Name</h5>
+                        <p class="card-text text-muted">Criada em: @playlist.CreatedAt.ToString("dd/MM/yyyy")</p>
+                        <a asp-action="Details" asp-route-id="@playlist.Id" class="btn btn-primary btn-sm">Abrir</a>
+                        <form asp-action="Delete" method="post" class="d-inline">
+                            @Html.AntiForgeryToken()
+                            <input type="hidden" name="id" value="@playlist.Id" />
+                            <button type="submit" class="btn btn-danger btn-sm">Excluir</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+}

@@ -1,0 +1,99 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetFrameworkIdentifier = .NETCoreApp
+build_property.TargetFrameworkVersion = v8.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = Streamer.Web
+build_property.RootNamespace = Streamer.Web
+build_property.ProjectDir = /Users/matheuspereirasantos/Desktop/programacao/projeto1Inf/Projeto2/src/Streamer.Web/
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = /Users/matheuspereirasantos/Desktop/programacao/projeto1Inf/Projeto2/src/Streamer.Web
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 8.0
+build_property.EnableCodeStyleSeverity = 
+
+[/Users/matheuspereirasantos/Desktop/programacao/projeto1Inf/Projeto2/src/Streamer.Web/Views/Account/Login.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQWNjb3VudC9Mb2dpbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/matheuspereirasantos/Desktop/programacao/projeto1Inf/Projeto2/src/Streamer.Web/Views/Account/Register.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQWNjb3VudC9SZWdpc3Rlci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/matheuspereirasantos/Desktop/programacao/projeto1Inf/Projeto2/src/Streamer.Web/Views/Favorite/Bands.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvRmF2b3JpdGUvQmFuZHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/matheuspereirasantos/Desktop/programacao/projeto1Inf/Projeto2/src/Streamer.Web/Views/Favorite/Songs.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvRmF2b3JpdGUvU29uZ3MuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/matheuspereirasantos/Desktop/programacao/projeto1Inf/Projeto2/src/Streamer.Web/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvSG9tZS9JbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/matheuspereirasantos/Desktop/programacao/projeto1Inf/Projeto2/src/Streamer.Web/Views/Home/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvSG9tZS9Qcml2YWN5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/matheuspereirasantos/Desktop/programacao/projeto1Inf/Projeto2/src/Streamer.Web/Views/Music/AlbumDetails.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvTXVzaWMvQWxidW1EZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/matheuspereirasantos/Desktop/programacao/projeto1Inf/Projeto2/src/Streamer.Web/Views/Music/BandDetails.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvTXVzaWMvQmFuZERldGFpbHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/matheuspereirasantos/Desktop/programacao/projeto1Inf/Projeto2/src/Streamer.Web/Views/Music/Bands.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvTXVzaWMvQmFuZHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/matheuspereirasantos/Desktop/programacao/projeto1Inf/Projeto2/src/Streamer.Web/Views/Music/Search.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvTXVzaWMvU2VhcmNoLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/matheuspereirasantos/Desktop/programacao/projeto1Inf/Projeto2/src/Streamer.Web/Views/Playlist/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUGxheWxpc3QvQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/matheuspereirasantos/Desktop/programacao/projeto1Inf/Projeto2/src/Streamer.Web/Views/Playlist/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUGxheWxpc3QvRGV0YWlscy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/matheuspereirasantos/Desktop/programacao/projeto1Inf/Projeto2/src/Streamer.Web/Views/Playlist/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUGxheWxpc3QvSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/matheuspereirasantos/Desktop/programacao/projeto1Inf/Projeto2/src/Streamer.Web/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL0Vycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/matheuspereirasantos/Desktop/programacao/projeto1Inf/Projeto2/src/Streamer.Web/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/matheuspereirasantos/Desktop/programacao/projeto1Inf/Projeto2/src/Streamer.Web/Views/Subscription/Plans.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU3Vic2NyaXB0aW9uL1BsYW5zLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/matheuspereirasantos/Desktop/programacao/projeto1Inf/Projeto2/src/Streamer.Web/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/matheuspereirasantos/Desktop/programacao/projeto1Inf/Projeto2/src/Streamer.Web/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/matheuspereirasantos/Desktop/programacao/projeto1Inf/Projeto2/src/Streamer.Web/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-tyb4wjm6gr

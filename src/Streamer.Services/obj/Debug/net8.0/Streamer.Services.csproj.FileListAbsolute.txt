@@ -1,0 +1,17 @@
+/Users/matheuspereirasantos/Desktop/programacao/projeto1Inf/Projeto2/src/Streamer.Services/obj/Debug/net8.0/Streamer.Services.csproj.AssemblyReference.cache
+/Users/matheuspereirasantos/Desktop/programacao/projeto1Inf/Projeto2/src/Streamer.Services/obj/Debug/net8.0/Streamer.Services.GeneratedMSBuildEditorConfig.editorconfig
+/Users/matheuspereirasantos/Desktop/programacao/projeto1Inf/Projeto2/src/Streamer.Services/obj/Debug/net8.0/Streamer.Services.AssemblyInfoInputs.cache
+/Users/matheuspereirasantos/Desktop/programacao/projeto1Inf/Projeto2/src/Streamer.Services/obj/Debug/net8.0/Streamer.Services.AssemblyInfo.cs
+/Users/matheuspereirasantos/Desktop/programacao/projeto1Inf/Projeto2/src/Streamer.Services/obj/Debug/net8.0/Streamer.Services.csproj.CoreCompileInputs.cache
+/Users/matheuspereirasantos/Desktop/programacao/projeto1Inf/Projeto2/src/Streamer.Services/bin/Debug/net8.0/Streamer.Services.deps.json
+/Users/matheuspereirasantos/Desktop/programacao/projeto1Inf/Projeto2/src/Streamer.Services/bin/Debug/net8.0/Streamer.Services.dll
+/Users/matheuspereirasantos/Desktop/programacao/projeto1Inf/Projeto2/src/Streamer.Services/bin/Debug/net8.0/Streamer.Services.pdb
+/Users/matheuspereirasantos/Desktop/programacao/projeto1Inf/Projeto2/src/Streamer.Services/bin/Debug/net8.0/Streamer.Data.dll
+/Users/matheuspereirasantos/Desktop/programacao/projeto1Inf/Projeto2/src/Streamer.Services/bin/Debug/net8.0/Streamer.Domain.dll
+/Users/matheuspereirasantos/Desktop/programacao/projeto1Inf/Projeto2/src/Streamer.Services/bin/Debug/net8.0/Streamer.Domain.pdb
+/Users/matheuspereirasantos/Desktop/programacao/projeto1Inf/Projeto2/src/Streamer.Services/bin/Debug/net8.0/Streamer.Data.pdb
+/Users/matheuspereirasantos/Desktop/programacao/projeto1Inf/Projeto2/src/Streamer.Services/obj/Debug/net8.0/Streamer.1BECA4F5.Up2Date
+/Users/matheuspereirasantos/Desktop/programacao/projeto1Inf/Projeto2/src/Streamer.Services/obj/Debug/net8.0/Streamer.Services.dll
+/Users/matheuspereirasantos/Desktop/programacao/projeto1Inf/Projeto2/src/Streamer.Services/obj/Debug/net8.0/refint/Streamer.Services.dll
+/Users/matheuspereirasantos/Desktop/programacao/projeto1Inf/Projeto2/src/Streamer.Services/obj/Debug/net8.0/Streamer.Services.pdb
+/Users/matheuspereirasantos/Desktop/programacao/projeto1Inf/Projeto2/src/Streamer.Services/obj/Debug/net8.0/ref/Streamer.Services.dll

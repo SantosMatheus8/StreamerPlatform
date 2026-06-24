@@ -1,0 +1,65 @@
+@model Streamer.Web.Models.SearchViewModel
+@{
+    ViewData["Title"] = "Buscar";
+}
+
+<h2>Buscar Música</h2>
+<form method="get" class="mb-4">
+    <div class="input-group">
+        <input type="text" name="q" value="@Model.Query" class="form-control" placeholder="Buscar bandas ou músicas..." />
+        <button type="submit" class="btn btn-primary">Buscar</button>
+    </div>
+</form>
+
+@if (!string.IsNullOrEmpty(Model.Query))
+{
+    @if (Model.Bands.Any())
+    {
+        <h4>Bandas</h4>
+        <div class="row mb-4">
+            @foreach (var band in Model.Bands)
+            {
+                <div class="col-md-4 mb-3">
+                    <div class="card">
+                        <div class="card-body">
+                            <h5 class="card-title">@band.Name</h5>
+                            <p class="card-text">@band.Description</p>
+                            <a asp-action="BandDetails" asp-route-id="@band.Id" class="btn btn-primary btn-sm">Ver</a>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    }
+
+    @if (Model.Songs.Any())
+    {
+        <h4>Músicas</h4>
+        <table class="table">
+            <thead>
+                <tr>
+                    <th>Título</th>
+                    <th>Banda</th>
+                    <th>Álbum</th>
+                    <th>Duração</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var song in Model.Songs)
+                {
+                    <tr>
+                        <td>@song.Title</td>
+                        <td>@song.BandName</td>
+                        <td>@song.AlbumTitle</td>
+                        <td>@TimeSpan.FromSeconds(song.DurationSeconds).ToString(@"m\:ss")</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    }
+
+    @if (!Model.Bands.Any() && !Model.Songs.Any())
+    {
+        <div class="alert alert-info">Nenhum resultado encontrado para "@Model.Query"</div>
+    }
+}

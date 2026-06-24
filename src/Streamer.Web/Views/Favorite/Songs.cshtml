@@ -1,0 +1,78 @@
+@model IEnumerable<Streamer.Services.DTOs.SongDto>
+@{
+    ViewData["Title"] = "Músicas Favoritas";
+    var currentSearch = ViewBag.Search as string ?? "";
+}
+
+<h2>Músicas Favoritas</h2>
+<p><a asp-action="Bands">Ver Bandas Favoritas</a></p>
+
+<form method="get" class="mb-4" id="searchForm">
+    <div class="input-group" style="max-width: 500px;">
+        <input type="text" name="search" id="searchInput" value="@currentSearch"
+               class="form-control" placeholder="Filtrar músicas favoritas pelo nome..." />
+        <button type="submit" class="btn btn-primary">Buscar</button>
+        @if (!string.IsNullOrEmpty(currentSearch))
+        {
+            <a asp-action="Songs" class="btn btn-secondary">Limpar</a>
+        }
+    </div>
+</form>
+
+@if (!Model.Any())
+{
+    @if (!string.IsNullOrEmpty(currentSearch))
+    {
+        <div class="alert alert-info">Nenhuma música favorita encontrada para "@currentSearch".</div>
+    }
+    else
+    {
+        <div class="alert alert-info">Você ainda não favoritou nenhuma música.</div>
+    }
+}
+else
+{
+    <table class="table mt-3">
+        <thead>
+            <tr>
+                <th>Título</th>
+                <th>Banda</th>
+                <th>Álbum</th>
+                <th>Duração</th>
+                <th>Ações</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var song in Model)
+            {
+                <tr>
+                    <td>@song.Title</td>
+                    <td>@song.BandName</td>
+                    <td>@song.AlbumTitle</td>
+                    <td>@TimeSpan.FromSeconds(song.DurationSeconds).ToString(@"m\:ss")</td>
+                    <td>
+                        <form asp-action="ToggleSong" method="post" class="d-inline">
+                            @Html.AntiForgeryToken()
+                            <input type="hidden" name="songId" value="@song.Id" />
+                            <button type="submit" class="btn btn-danger btn-sm">Remover</button>
+                        </form>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+@section Scripts {
+    <script>
+        (function () {
+            var timer;
+            document.getElementById('searchInput').addEventListener('input', function () {
+                clearTimeout(timer);
+                timer = setTimeout(function () {
+                    document.getElementById('searchForm').submit();
+                }, 400);
+            });
+        })();
+    </script>
+}

@@ -1,0 +1,11 @@
+**/bin/
+**/obj/
+**/.vs/
+**/node_modules/
+.git
+.gitignore
+*.sln.DotSettings
+publish/
+azurite-data/
+scripts/
+.github/

@@ -1,0 +1,68 @@
+@model IEnumerable<Streamer.Services.DTOs.BandDto>
+@{
+    ViewData["Title"] = "Bandas Favoritas";
+    var currentSearch = ViewBag.Search as string ?? "";
+}
+
+<h2>Bandas Favoritas</h2>
+<p><a asp-action="Songs">Ver Músicas Favoritas</a></p>
+
+<form method="get" class="mb-4" id="searchForm">
+    <div class="input-group" style="max-width: 500px;">
+        <input type="text" name="search" id="searchInput" value="@currentSearch"
+               class="form-control" placeholder="Filtrar bandas favoritas pelo nome..." />
+        <button type="submit" class="btn btn-primary">Buscar</button>
+        @if (!string.IsNullOrEmpty(currentSearch))
+        {
+            <a asp-action="Bands" class="btn btn-secondary">Limpar</a>
+        }
+    </div>
+</form>
+
+@if (!Model.Any())
+{
+    @if (!string.IsNullOrEmpty(currentSearch))
+    {
+        <div class="alert alert-info">Nenhuma banda favorita encontrada para "@currentSearch".</div>
+    }
+    else
+    {
+        <div class="alert alert-info">Você ainda não favoritou nenhuma banda.</div>
+    }
+}
+else
+{
+    <div class="row mt-3">
+        @foreach (var band in Model)
+        {
+            <div class="col-md-4 mb-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title">@band.Name</h5>
+                        <p class="card-text">@band.Description</p>
+                        <a asp-controller="Music" asp-action="BandDetails" asp-route-id="@band.Id" class="btn btn-primary btn-sm">Ver</a>
+                        <form asp-action="ToggleBand" method="post" class="d-inline">
+                            @Html.AntiForgeryToken()
+                            <input type="hidden" name="bandId" value="@band.Id" />
+                            <button type="submit" class="btn btn-danger btn-sm">Remover</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+}
+
+@section Scripts {
+    <script>
+        (function () {
+            var timer;
+            document.getElementById('searchInput').addEventListener('input', function () {
+                clearTimeout(timer);
+                timer = setTimeout(function () {
+                    document.getElementById('searchForm').submit();
+                }, 400);
+            });
+        })();
+    </script>
+}
